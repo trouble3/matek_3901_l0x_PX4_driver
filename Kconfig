@@ -1,0 +1,6 @@
+menuconfig DRIVERS_OPTICAL_FLOW_MATEK_3901_L0X
+    bool "Matek 3901-L0X optical flow and rangefinder"
+    default n
+    ---help---
+        Enable Matek 3901-L0X MSP serial driver.
+        Publishes sensor_optical_flow and distance_sensor.

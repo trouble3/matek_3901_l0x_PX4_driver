@@ -1,0 +1,17 @@
+# module_name: Matek 3901-L0X optical flow and rangefinder
+# serial_config:
+#     - command: matek_3901_l0x start -d ${SERIAL_DEV}
+#       port_config_param:
+#         name: SENS_MATEK3901_CFG
+#         group: Sensors
+module_name: matek_3901_l0x
+
+parameters:
+    - group: Sensors
+      definitions:
+          MATEK3901_EN:
+              description:
+                  short: Enable Matek 3901-L0X driver
+              type: boolean
+              default: 1
+              reboot_required: true
