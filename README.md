@@ -247,7 +247,7 @@ Do not enable EKF2 optical-flow fusion until the flow scale, signs, orientation,
 
 Do not assume that adding the parameter metadata alone starts the driver at boot. Also ensure the UART is not claimed by the board console or another peripheral.
 
-Add these code in the file ```text boards/holybro/kakuteh7/init/rc.board_sensors ```
+Add these code in the file ```boards/holybro/kakuteh7/init/rc.board_sensors ```
 
 ```sh
 # Matek 3901-L0X: PMW3901 optical flow + VL53L0X rangefinder
